@@ -1,0 +1,24 @@
+✔ 4.1.1 Requisitos
+
+El sistema permite gestionar pedidos mediante operaciones CRUD.
+Se consideran requisitos no funcionales como escalabilidad mediante MongoDB Atlas y acceso seguro mediante credenciales.
+
+✔ 4.1.2 Sistema Operativo
+
+Se utilizó Windows 10 debido a su compatibilidad con Node.js, MongoDB y herramientas de desarrollo.
+
+✔ 4.1.3 Configuración
+
+Se instaló Node.js, se configuró MongoDB Atlas y se utilizaron puertos 4001 a 4005 para la API.
+
+✔ 4.1.4 DBMS
+
+Se utilizó MongoDB Atlas como base de datos NoSQL, permitiendo almacenamiento flexible mediante documentos JSON.
+
+✔ 4.1.5 Modelo de Datos
+
+Se implementó una colección “pedidos” con subdocumentos (cliente) y arreglos (productos).
+
+✔ 4.1.6 Desarrollo
+
+Se desarrolló una API REST en Node.js con operaciones CRUD completas y una aplicación cliente en Tkinter conectada mediante HTTP.
